@@ -62,6 +62,13 @@
   display: flex;
 }
 
+.nav-eyebrow {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
 .nav-menu .nav-list {
   margin-top: 12px;
 }
