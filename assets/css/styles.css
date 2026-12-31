@@ -64,7 +64,7 @@
 
 .nav-eyebrow {
   font-size: 16px;
-  line-height: 22px;
+  line-height: 24px;
   font-weight: 400;
   color: var(--color-muted);
 }
@@ -139,22 +139,44 @@
 
 .drawer-cta-meta > span {
   font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
   color: var(--color-ash);
 }
 
 .drawer-cta-meta > div {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.drawer-cta-meta s {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  color: rgba(64, 61, 56, 0.7);
+  text-decoration-color: var(--color-accent);
+  text-decoration-thickness: 2px;
+  white-space: nowrap;
 }
 
 .drawer-cta-meta strong {
-  font-size: 20px;
+  font-size: 18px;
+  line-height: 22px;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .drawer-cta .btn-primary {
   width: 100%;
+}
+
+.drawer-cta-note {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--color-muted);
+  text-align: center;
 }
 
 /* 2. HERO */
